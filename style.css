@@ -1,0 +1,26 @@
+body{
+font-family: Arial;
+background-color: #f4fff4;
+text-align: center;
+}
+
+.contenedor{
+width: 80%;
+margin: auto;
+}
+
+.tipo{
+border: 2px solid lightgreen;
+margin: 20px;
+padding: 10px;
+border-radius: 10px;
+background-color: white;
+}
+
+/* tamaño de las imágenes */
+img{
+width: 120px;
+height: auto;
+margin: 10px;
+border-radius: 8px;
+}
